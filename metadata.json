@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Ponto",
+  "description": "Envie a foto do seu cartão de ponto para extrair e calcular suas horas trabalhadas e horas em dobro de forma automática.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
